@@ -1,0 +1,8 @@
+{
+  "name": "440 Clinic - Cotizador Premium",
+  "description": "Una aplicación elegante y profesional para la cotización de procedimientos de cirugía plástica y medicina estética en 440 Clinic, con asistente de IA integrado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
